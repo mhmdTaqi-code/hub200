@@ -1,0 +1,1 @@
+{"version":3,"file":"student.d.ts","sourceRoot":"","sources":["../../src/moudles/student.ts"],"names":[],"mappings":"AAAA,OAAO,QAAQ,EAAG,EAAU,QAAQ,EAAC,MAAM,UAAU,CAAC;AAGtD,UAAU,SAAU,SAAQ,QAAQ;IAChC,SAAS,EAAC,MAAM,CAAC;IACjB,KAAK,EAAC,MAAM,CAAC;IACb,GAAG,EAAC,MAAM,CAAC;IACX,KAAK,EAAC,MAAM,CAAA;CACf;AAYD,eAAO,MAAM,cAAc;;;;OAAyD,CAAC"}
